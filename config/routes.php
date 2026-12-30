@@ -19,3 +19,7 @@ $router->get('/cart',                    [CartController::class, 'index']);
 $router->post('/cart/add',               [CartController::class, 'add']);
 $router->post('/cart/update',            [CartController::class, 'update']);
 
+$router->get('/checkout',                [OrderController::class, 'checkout']);
+$router->post('/checkout',               [OrderController::class, 'store']);
+$router->get('/orders',                  [OrderController::class, 'index']);
+$router->get('/orders/{id}',             [OrderController::class, 'show']);
