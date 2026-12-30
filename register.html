@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đăng ký · MiniShop</title>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="/">🛒 MiniShop <span class="tag">MVC</span></a>
+    <nav class="nav">
+      <a href="/products">Sản phẩm</a>
+      <a href="/cart">Giỏ hàng</a>
+                </nav>
+    <div class="account">
+              <a class="btn ghost sm" href="/login">Đăng nhập</a>
+        <a class="btn sm" href="/register">Đăng ký</a>
+          </div>
+  </div>
+</header>
+<main class="wrap">
+<section class="panel form auth-box">
+  <h1>Đăng ký</h1>
+  <form method="post" action="/register" novalidate>
+    <input type="hidden" name="csrf_token" value="baafc19a4b08712e67dec61187e84ad7998003976870382851d81cfe4ecc2f18">          <label>Username        <input type="text" name="username" value="">
+      </label>
+                <label>Email        <input type="email" name="email" value="">
+      </label>
+                <label>Họ và tên        <input type="text" name="full_name" value="">
+      </label>
+              <label>Mật khẩu <input type="password" name="password"></label>
+        <label>Nhập lại mật khẩu <input type="password" name="password_confirm"></label>
+        <div class="actions"><button class="btn block">Tạo tài khoản</button></div>
+  </form>
+</section>
+
+</main>
+<footer class="foot wrap">MiniShop MVC · PHPLab04 · OOP · MVC · Routing</footer>
+</body>
+</html>

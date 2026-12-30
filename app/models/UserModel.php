@@ -45,3 +45,4 @@ final class UserModel extends Model
         $stmt->execute([$username, $email, $fullName, password_hash($password, PASSWORD_DEFAULT), 'user']);
         return (int)$this->db->lastInsertId();
     }
+}
