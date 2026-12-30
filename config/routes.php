@@ -1,3 +1,5 @@
 <?php
-$router->get('/hello',          [HelloController::class, 'index']);
-$router->get('/hello/{name}',   [HelloController::class, 'greet']);
+$router->get('/',                        [HomeController::class, 'index']);
+$router->get('/products',                [ProductController::class, 'index']);
+$router->get('/products/{id}',           [ProductController::class, 'show']);
+
